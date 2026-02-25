@@ -1,0 +1,17 @@
+Log Analysis Report
+============================================================
+
+File: sample.log
+Total Lines: 50
+Patterns Checked: 7
+Anomalies Detected: 2
+
+Results:
+------------------------------------------------------------
+ERROR: 28/10 [ANOMALY]
+CRITICAL: 3/5 [OK]
+WARNING: 7/20 [OK]
+Exception: 2/3 [OK]
+Failed: 13/10 [ANOMALY]
+Timeout: 3/5 [OK]
+INFO: 7/100 [OK]

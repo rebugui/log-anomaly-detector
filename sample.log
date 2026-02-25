@@ -1,0 +1,50 @@
+2024-01-15 10:23:45 INFO Application started successfully
+2024-01-15 10:23:46 DEBUG Loading configuration from config.yaml
+2024-01-15 10:23:47 INFO Database connection established
+2024-01-15 10:24:15 WARNING High memory usage detected: 85%
+2024-01-15 10:25:30 ERROR Failed to connect to external API: timeout
+2024-01-15 10:25:31 ERROR Retry attempt 1 for API connection
+2024-01-15 10:25:32 ERROR Retry attempt 2 for API connection
+2024-01-15 10:26:15 INFO User login: user123
+2024-01-15 10:27:00 ERROR Database query timeout
+2024-01-15 10:27:45 WARNING Slow response time: 5.2 seconds
+2024-01-15 10:28:00 ERROR Connection pool exhausted
+2024-01-15 10:28:30 CRITICAL System running out of memory
+2024-01-15 10:29:00 ERROR Failed to process request
+2024-01-15 10:29:15 ERROR File not found: /tmp/data.csv
+2024-01-15 10:29:45 WARNING CPU usage high: 90%
+2024-01-15 10:30:00 ERROR Exception occurred: NullPointerException
+2024-01-15 10:30:15 Traceback (most recent call last):
+2024-01-15 10:30:16   File "app.py", line 234, in process
+2024-01-15 10:30:17     result = data['key']
+2024-01-15 10:30:18 KeyError: 'key'
+2024-01-15 10:30:30 ERROR Failed to send email notification
+2024-01-15 10:31:00 WARNING Disk space low: 10% remaining
+2024-01-15 10:31:30 ERROR Failed to parse JSON response
+2024-01-15 10:32:00 CRITICAL Service unavailable
+2024-01-15 10:32:30 ERROR Timeout waiting for response
+2024-01-15 10:33:00 ERROR Authentication failed for user456
+2024-01-15 10:33:30 ERROR Maximum retries exceeded
+2024-01-15 10:34:00 INFO Scheduled task completed
+2024-01-15 10:34:30 ERROR Failed to write to log file
+2024-01-15 10:35:00 WARNING Network latency high: 200ms
+2024-01-15 10:35:30 ERROR Invalid configuration parameter
+2024-01-15 10:36:00 ERROR Session expired for user789
+2024-01-15 10:36:30 ERROR Failed to update cache
+2024-01-15 10:37:00 INFO Backup process started
+2024-01-15 10:37:30 ERROR Backup failed: insufficient space
+2024-01-15 10:38:00 ERROR SSL certificate validation failed
+2024-01-15 10:38:30 WARNING Thread pool queue full
+2024-01-15 10:39:00 ERROR Request rate limit exceeded
+2024-01-15 10:39:30 ERROR Failed to deserialize object
+2024-01-15 10:40:00 CRITICAL Database connection lost
+2024-01-15 10:40:30 ERROR Transaction rollback failed
+2024-01-15 10:41:00 INFO Health check passed
+2024-01-15 10:41:30 ERROR Invalid API key
+2024-01-15 10:42:00 ERROR Permission denied
+2024-01-15 10:42:30 ERROR File upload failed
+2024-01-15 10:43:00 WARNING Memory leak detected
+2024-01-15 10:43:30 ERROR Failed to acquire lock
+2024-01-15 10:44:00 ERROR Deadlock detected
+2024-01-15 10:44:30 ERROR Stack overflow in thread-12
+2024-01-15 10:45:00 INFO Application shutdown initiated
